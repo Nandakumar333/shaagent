@@ -25,10 +25,10 @@
   "dependencies": {
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
-    "detect-indent": "^7.0.2",
+    "detect-indent": "^8.0.0",
     "fs-extra": "^11.4.1",
     "handlebars": "^4.7.9",
-    "inquirer": "^14.3.0",
+    "inquirer": "^16.0.1",
     "ora": "^10.0.0",
     "read-pkg-up": "^11.0.0"
   },
@@ -43,11 +43,11 @@
     "@vitest/coverage-v8": "^5.0.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.11.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "typescript-eslint": "^8.70.1",
-    "vite": "^8.3.8",
+    "vite": "^8.4.4",
     "vite-node": "6.0.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "ai",
